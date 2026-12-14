@@ -70,6 +70,7 @@
 
 ## 🗒️ Cheatsheets
 - [C# 9.0 Cheat sheet](https://github.com/alugili/CSharp-9-CheatSheet/blob/main/CSharp_9_CheatSheet.pdf)
+- [QuorumProof C# vs SQL Server Rounding Calculator](https://quorumproof.com/tools/dotnet-bankers-rounding-tester/) - Free browser tool comparing C# decimal `MidpointRounding.ToEven` against SQL Server `ROUND` on half-cent tax and invoice amounts.
 
 ### ✍️ Blogs
 - [Official .NET Blog](https://devblogs.microsoft.com/dotnet/)
